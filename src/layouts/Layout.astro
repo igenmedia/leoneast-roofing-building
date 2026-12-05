@@ -15,7 +15,7 @@ interface Props {
 
 const { title, description, listing = false, lead, noindex = false } = Astro.props;
 
-const path = Astro.url.pathname.replace(/\/+$/, "");
+const path = Astro.url.pathname.replace(/\/index(?:\.html)?$/, "/").replace(/\.html$/, "").replace(/\/+$/, "");
 const canonical = new URL(path || "/", company.url).toString();
 const share = new URL(photo("leoneast-roofing-team-retiling-share"), company.url).toString();
 
