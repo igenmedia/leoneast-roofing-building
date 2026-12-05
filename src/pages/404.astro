@@ -1,0 +1,21 @@
+---
+// Real 404 page: Cloudflare Pages serves this with a 404 status. Without it, unknown
+// URLs fell back to the homepage with a 200 (a "soft 404" in Google's eyes).
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Page Not Found" description="Sorry, this page could not be found.">
+  <section class="nf">
+    <h1><a href="/">Sorry, that page isn't here</a></h1>
+    <p>It might have been moved or renamed. Go back to the homepage to find what you need, or give us a call.</p>
+    <p class="nf-links"><a href="/">Back to the homepage</a><a href="/contact">Contact us</a></p>
+  </section>
+</Layout>
+
+<style>
+  .nf { max-width: 42rem; margin: 0 auto; padding: 9rem 1.5rem 6rem; text-align: center; }
+  .nf h1 { font-size: 2.25rem; font-weight: 800; line-height: 1.15; }
+  .nf p { margin-top: 1rem; font-size: 1.05rem; line-height: 1.6; }
+  .nf-links { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
+  .nf-links a { text-decoration: underline; font-weight: 600; }
+</style>

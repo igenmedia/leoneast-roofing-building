@@ -8,6 +8,8 @@ export default defineConfig({
   site: 'https://www.leoneastroofing.co.uk',
 
   trailingSlash: 'never',
+  // 'file' serves /page directly (directory format 308s /page -> /page/, contradicting the canonical).
+  build: { format: 'file' },
 
   vite: {
     plugins: [tailwindcss()]
